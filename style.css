@@ -1,0 +1,63 @@
+/* ========================================================
+======================= UNIVERSAL
+======================================================== */
+*{
+  margin: 0px;
+  padding: 0px;
+  user-select: none;
+}
+/* ========================================================
+======================= BODY
+======================================================== */
+body{
+  position: fixed;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+  background: black;
+}
+/* ========================================================
+======================= COMMENT
+======================================================== */
+.appInfo{
+  background: 90%;
+  height: 100px;
+  width: 250px;
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  gap: 10px;
+  border: 1px solid white;
+  border-radius: 10px;
+  padding: 5px;
+}
+
+.icon{
+  width: 50px;
+  height: 50px;
+  border: 2px solid white;
+}
+
+.icon img{
+  width: 100%;
+  height: 100%;
+}
+
+.name{
+  font-size: 15px;
+  font-weight: bold;
+  color: white;
+}
+
+#download{
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  font-size: 15px;
+  font-weight: bold;
+}
